@@ -25,3 +25,20 @@ content:
       - name: facebook
         label: Facebook
         type: string
+        
+  - name: portada
+    label: Portada principal
+    type: file
+    path: portada.json
+    format: json
+    fields:
+      - name: imagen
+        label: Fotografía de portada
+        type: image
+      - name: titulo
+        label: Título principal
+        type: string
+      - name: descripcion
+        label: Descripción
+        type: text
+
