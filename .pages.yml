@@ -1,44 +1,187 @@
-
 media:
   input: media
   output: /media
-
 content:
-  - name: contacto
-    label: Contacto y redes sociales
-    type: file
-    path: contacto.json
-    format: json
+- name: contacto
+  label: Contacto y redes sociales
+  type: file
+  path: contacto.json
+  format: json
+  fields:
+  - name: whatsapp
+    label: Whatsapp
+    type: string
+  - name: pixieset
+    label: Pixieset
+    type: string
+  - name: instagram
+    label: Instagram
+    type: string
+  - name: tiktok
+    label: Tiktok
+    type: string
+  - name: facebook
+    label: Facebook
+    type: string
+- name: portada
+  label: Portada principal
+  type: file
+  path: portada.json
+  format: json
+  fields:
+  - name: imagen
+    label: Fotografía de portada
+    type: image
+  - name: titulo
+    label: Título principal
+    type: string
+  - name: descripcion
+    label: Descripción
+    type: text
+  - name: titulo_en
+    label: Título en inglés
+    type: string
+  - name: descripcion_en
+    label: Descripción en inglés
+    type: text
+  - name: imagen2
+    label: Segunda fotografía
+    type: image
+  - name: imagen3
+    label: Tercera fotografía
+    type: image
+- name: contenido
+  label: Galerías, videos y servicios
+  type: file
+  path: contenido.json
+  format: json
+  fields:
+  - name: galerias
+    label: Galerías
+    type: object
+    list: true
     fields:
-      - name: whatsapp
-        label: WhatsApp
+    - name: imagen
+      label: Fotografía
+      type: image
+    - name: titulo
+      label: Título
+      type: object
+      fields:
+      - name: es
+        label: Español
         type: string
-      - name: pixieset
-        label: Pixieset
+      - name: en
+        label: English
         type: string
-      - name: instagram
-        label: Instagram
+    - name: subtitulo
+      label: Subtítulo
+      type: object
+      fields:
+      - name: es
+        label: Español
         type: string
-      - name: tiktok
-        label: TikTok
+      - name: en
+        label: English
         type: string
-      - name: facebook
-        label: Facebook
-        type: string
-        
-  - name: portada
-    label: Portada principal
-    type: file
-    path: portada.json
-    format: json
+    - name: enlace
+      label: Enlace
+      type: string
+  - name: destacado
+    label: Video destacado
+    type: object
     fields:
-      - name: imagen
-        label: Fotografía de portada
-        type: image
-      - name: titulo
-        label: Título principal
-        type: string
-      - name: descripcion
-        label: Descripción
+    - name: titulo
+      label: Título
+      type: string
+    - name: descripcion
+      label: Descripción
+      type: object
+      fields:
+      - name: es
+        label: Español
         type: text
-
+      - name: en
+        label: English
+        type: text
+    - name: imagen
+      label: Miniatura
+      type: image
+    - name: video
+      label: Ruta MP4 o URL directa
+      type: string
+  - name: videos
+    label: Colecciones de video
+    type: object
+    list: true
+    fields:
+    - name: imagen
+      label: Miniatura
+      type: image
+    - name: categoria
+      label: Categoría
+      type: string
+    - name: titulo
+      label: Título
+      type: object
+      fields:
+      - name: es
+        label: Español
+        type: string
+      - name: en
+        label: English
+        type: string
+    - name: descripcion
+      label: Descripción
+      type: object
+      fields:
+      - name: es
+        label: Español
+        type: text
+      - name: en
+        label: English
+        type: text
+    - name: video
+      label: Ruta MP4 o URL directa (opcional)
+      type: string
+  - name: servicios
+    label: Servicios y paquetes
+    type: object
+    list: true
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: object
+      fields:
+      - name: es
+        label: Español
+        type: string
+      - name: en
+        label: English
+        type: string
+    - name: titulo
+      label: Título
+      type: object
+      fields:
+      - name: es
+        label: Español
+        type: string
+      - name: en
+        label: English
+        type: string
+    - name: descripcion
+      label: Descripción
+      type: object
+      fields:
+      - name: es
+        label: Español
+        type: text
+      - name: en
+        label: English
+        type: text
+    - name: precio
+      label: Precio (opcional)
+      type: string
+    - name: enlace
+      label: Enlace de cotización
+      type: string
