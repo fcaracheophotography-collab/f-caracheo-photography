@@ -48,4 +48,24 @@
   }
 })();
 </script>
+
+<script>
+(async function () {
+  try {
+    const respuesta = await fetch('./portada.json');
+    if (!respuesta.ok) throw new Error(respuesta.status);
+    const portada = await respuesta.json();
+
+    const foto = document.querySelector('.hero .slide');
+
+    if (foto && portada.imagen) {
+      foto.style.backgroundImage =
+        `url("${portada.imagen}")`;
+    }
+  } catch (error) {
+    console.warn('Error al cargar portada:', error);
+  }
+})();
+</script>
+
 </body></html>
