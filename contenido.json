@@ -1,10 +1,10 @@
 {
   "galerias": [
     {
-      "imagen": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=850&q=80",
+      "imagen": "/media/untitled-5.jpg",
       "titulo": {
-        "es": "Bodas",
-        "en": "Weddings"
+        "es": "Bodas y Matrimonios ",
+        "en": "Wedding Photography"
       },
       "subtitulo": {
         "es": "01 / Celebraciones",
@@ -13,7 +13,7 @@
       "enlace": "https://wa.me/13233936289?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20fotograf%C3%ADa%20de%20bodas"
     },
     {
-      "imagen": "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=850&q=80",
+      "imagen": "/media/untitled-148.jpg",
       "titulo": {
         "es": "Quinceañeras",
         "en": "Quinceañeras"
@@ -25,7 +25,7 @@
       "enlace": "https://wa.me/13233936289?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20quincea%C3%B1eras"
     },
     {
-      "imagen": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=850&q=80",
+      "imagen": "/media/untitled-134.jpg",
       "titulo": {
         "es": "Sweet Sixteen",
         "en": "Sweet Sixteen"
@@ -35,6 +35,52 @@
         "en": "03 / Unforgettable Moments"
       },
       "enlace": "https://wa.me/13233936289?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Sweet%20Sixteen"
+    }
+  ],
+  "destacado": {
+    "titulo": "Quinceañera | A Cinematic Story",
+    "descripcion": {
+      "es": "Una celebración inolvidable, contada a través de la luz, la emoción y el movimiento.",
+      "en": "An unforgettable celebration told through light, emotion, and movement."
+    },
+    "imagen": "/media/untitled-3.jpg",
+    "video": "quinceanera_01.mp4"
+  },
+  "videos": [
+    {
+      "imagen": "/media/untitled-24.jpg",
+      "categoria": "Wedding Films",
+      "titulo": {
+        "es": "Historias de amor",
+        "en": "Love Stories"
+      },
+      "descripcion": {
+        "es": "Próximamente: nuevas producciones en esta colección.",
+        "en": "Coming soon: new films in this collection."
+      }
+    },
+    {
+      "categoria": "Quinceañeras",
+      "titulo": {
+        "es": "Quinceañera | A Cinematic Story",
+        "en": "Quinceañera | A Cinematic Story"
+      },
+      "descripcion": {
+        "es": "Mira nuestro primer cortometraje destacado de quinceañera.",
+        "en": "Watch our first featured quinceañera film."
+      }
+    },
+    {
+      "imagen": "/media/untitled-101.jpg",
+      "categoria": "Highlights",
+      "titulo": {
+        "es": "Celebraciones",
+        "en": "Celebrations"
+      },
+      "descripcion": {
+        "es": "Próximamente: nuevas producciones en esta colección.",
+        "en": "Coming soon: new films in this collection."
+      }
     }
   ],
   "servicios": [
@@ -51,7 +97,6 @@
         "es": "Cobertura artística y profesional para preservar cada momento importante.",
         "en": "Artistic, professional coverage to preserve every important moment."
       },
-      "precio": "",
       "enlace": "https://wa.me/13233936289?text=Hola%2C%20quiero%20cotizar%20fotograf%C3%ADa"
     },
     {
@@ -67,7 +112,6 @@
         "es": "Películas de celebración con edición cuidada y una narrativa emotiva.",
         "en": "Celebration films with thoughtful editing and emotional storytelling."
       },
-      "precio": "",
       "enlace": "https://wa.me/13233936289?text=Hola%2C%20quiero%20cotizar%20video"
     },
     {
@@ -83,58 +127,7 @@
         "es": "Una cobertura integral con una estética coherente en fotografía y película.",
         "en": "Complete coverage with a cohesive visual style across photography and film."
       },
-      "precio": "",
       "enlace": "https://wa.me/13233936289?text=Hola%2C%20quiero%20cotizar%20foto%20y%20video"
     }
-  ],
-  "videos": [
-    {
-      "imagen": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=850&q=80",
-      "categoria": "Wedding Films",
-      "titulo": {
-        "es": "Historias de amor",
-        "en": "Love Stories"
-      },
-      "descripcion": {
-        "es": "Próximamente: nuevas producciones en esta colección.",
-        "en": "Coming soon: new films in this collection."
-      },
-      "video": ""
-    },
-    {
-      "imagen": "miniatura_quinceanera.jpg",
-      "categoria": "Quinceañeras",
-      "titulo": {
-        "es": "Quinceañera | A Cinematic Story",
-        "en": "Quinceañera | A Cinematic Story"
-      },
-      "descripcion": {
-        "es": "Mira nuestro primer cortometraje destacado de quinceañera.",
-        "en": "Watch our first featured quinceañera film."
-      },
-      "video": ""
-    },
-    {
-      "imagen": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=850&q=80",
-      "categoria": "Highlights",
-      "titulo": {
-        "es": "Celebraciones",
-        "en": "Celebrations"
-      },
-      "descripcion": {
-        "es": "Próximamente: nuevas producciones en esta colección.",
-        "en": "Coming soon: new films in this collection."
-      },
-      "video": ""
-    }
-  ],
-  "destacado": {
-    "titulo": "Quinceañera | A Cinematic Story",
-    "descripcion": {
-      "es": "Una celebración inolvidable, contada a través de la luz, la emoción y el movimiento.",
-      "en": "An unforgettable celebration told through light, emotion, and movement."
-    },
-    "imagen": "miniatura_quinceanera.jpg",
-    "video": "quinceanera_01.mp4"
-  }
+  ]
 }
