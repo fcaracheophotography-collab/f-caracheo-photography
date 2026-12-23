@@ -50,6 +50,51 @@ content:
   - name: imagen3
     label: Tercera fotografía
     type: image
+  - name: titulo_tamano
+    label: Tamaño del título (% del original)
+    type: number
+  - name: texto_ancho
+    label: Ancho del texto en computadora (%)
+    type: number
+  - name: filtro
+    label: Intensidad del filtro oscuro (%)
+    type: number
+  - name: foto1_x
+    label: Foto 1 — Horizontal (0–100)
+    type: number
+  - name: foto1_y
+    label: Foto 1 — Vertical (0–100)
+    type: number
+  - name: foto1_movil_x
+    label: Foto 1 — Horizontal móvil (0–100)
+    type: number
+  - name: foto1_movil_y
+    label: Foto 1 — Vertical móvil (0–100)
+    type: number
+  - name: foto2_x
+    label: Foto 2 — Horizontal (0–100)
+    type: number
+  - name: foto2_y
+    label: Foto 2 — Vertical (0–100)
+    type: number
+  - name: foto2_movil_x
+    label: Foto 2 — Horizontal móvil (0–100)
+    type: number
+  - name: foto2_movil_y
+    label: Foto 2 — Vertical móvil (0–100)
+    type: number
+  - name: foto3_x
+    label: Foto 3 — Horizontal (0–100)
+    type: number
+  - name: foto3_y
+    label: Foto 3 — Vertical (0–100)
+    type: number
+  - name: foto3_movil_x
+    label: Foto 3 — Horizontal móvil (0–100)
+    type: number
+  - name: foto3_movil_y
+    label: Foto 3 — Vertical móvil (0–100)
+    type: number
 - name: contenido
   label: Galerías, videos y servicios
   type: file
