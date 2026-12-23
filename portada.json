@@ -1,5 +1,20 @@
 {
   "imagen": "/media/portada-bodas-prueba.jpg.jpg",
   "titulo": "Momentos que perduran.",
-  "descripcion": "Historias auténticas, imágenes inolvidables. Capturamos la emoción de cada celebración con una mirada artística y cinematográfica."
+  "descripcion": "Historias auténticas, imágenes inolvidables. Capturamos la emoción de cada celebración con una mirada artística y cinematográfica.",
+  "titulo_tamano": 75,
+  "texto_ancho": 45,
+  "filtro": 30,
+  "foto1_x": 50,
+  "foto1_y": 50,
+  "foto1_movil_x": 50,
+  "foto1_movil_y": 50,
+  "foto2_x": 50,
+  "foto2_y": 50,
+  "foto2_movil_x": 50,
+  "foto2_movil_y": 50,
+  "foto3_x": 50,
+  "foto3_y": 50,
+  "foto3_movil_x": 50,
+  "foto3_movil_y": 50
 }
